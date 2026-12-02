@@ -2,13 +2,13 @@ import java.util.*;
 
 public class collectioninterfaceBasics {
     public static void main(String[] args){
-        List<String> list = new ArrayList<>();
+        // List<String> list = new ArrayList<>();
         
-        list.add("Java");
-        list.add("Python");
-        list.add("Java");
-        list.add("JavaScript");
-        System.out.println("List : " + list);
+        // list.add("Java");
+        // list.add("Python");
+        // list.add("Java");
+        // list.add("JavaScript");
+        // System.out.println("List : " + list);
 
         // //get(i), set(i, x), indexOf(x),subList(a, b)
         // System.out.println("get(1)          :" + list.get(1));
@@ -27,19 +27,24 @@ public class collectioninterfaceBasics {
         // System.out.println("IsEmpty     :" + list.isEmpty());
 
 
-        Set<String> set = new HashSet<>(list);
-        set.add("GoLang");
-        set.add("GoLang");      //Doesnt store duplicate files
-        System.out.println("Set  :" + set);
-        set.clear();
-        System.out.println("Set after clear() " + set + " (is empty: "+ set.isEmpty() + ")");
+        // Set<String> set = new HashSet<>(list);
+        // set.add("GoLang");
+        // set.add("GoLang");      //Doesnt store duplicate files
+        // System.out.println("Set  :" + set);
+        // set.clear();
+        // System.out.println("Set after clear() " + set + " (is empty: "+ set.isEmpty() + ")");
 
-        // Queue<String> queue = new LinkedList<>();
-        // queue.offer("Preetham Shetty");
-        // queue.offer("Anush Shetty");
-        // queue.offer("Roopesh");
-        // System.out.println("Queue : " + queue.poll()); //first in first out [Preetham Shetty leaves queue]
-        // System.out.println("Queue : " + queue);
+        Queue<String> queue = new LinkedList<>();
+        queue.offer("Preetham Shetty");
+        queue.offer("Anush Shetty");
+        queue.offer("Roopesh");
+        System.out.println("Queue : " + queue);
+        System.out.println("peek() (head) : " + queue.peek());
+        System.out.println("Queue : " + queue.poll()); //first in first out [Preetham Shetty leaves queue]
+        System.out.println("Queue : " + queue);
+
+
+
 
         // Map<Integer, String> map = new HashMap<>();
         // map.put(1, "Preetham Shetty");
